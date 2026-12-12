@@ -14,6 +14,8 @@ Long-read consensus assembly and short-read polishing for five NCPPB isolates of
 
 Source: [read retrieval commands](01_reads/commands.txt).
 
+The [11728_X0057 Illumina delivery record](01_reads/11728_X0057/) links these five isolates to the facility sample labels and documents the separate negative control. Its [checksum inventory](01_reads/11728_X0057/fastq_checksums.tsv) covers both original and fastp-labelled files. The supplied hashes have not been checked against FASTQ contents.
+
 ## Workflow
 
 | Stage | Commands |
