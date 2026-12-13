@@ -86,3 +86,9 @@ The recorded workflow includes manual contig removal. Treat commands as historic
 ## Related research resources
 
 See the [central bacterial genome assembly catalogue](https://github.com/davidjstudholme/assembling-bacterial-genomes) for assembly provenance, public accession reconciliation and selection evidence, and its [companion repository index](https://github.com/davidjstudholme/assembling-bacterial-genomes/blob/main/RELATED_REPOSITORIES.md). Shared strains or projects do not establish sequence identity between assembly versions.
+
+## Historical Exeter sequencing records
+
+[Exeter project 10225](https://github.com/davidjstudholme/assembling-bacterial-genomes/tree/main/exeter-10225) includes the label 2251 in both V0078 and V0086. The reports show 151 bp paired reads. Neither report identifies the Illumina accession SRR34103841 listed above. Keep these records separate when documenting assembly inputs.
+
+A shared isolate number cannot establish FASTQ identity. See the [sequencing methods guide](https://github.com/davidjstudholme/assembling-bacterial-genomes/blob/main/SEQUENCING_METHODS.md) for the scope of each preparation record.
