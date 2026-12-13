@@ -28,6 +28,34 @@ These are proposed comparisons. The historical observations have yet to be teste
 
 [Nakato et al. (2021)](https://pmc.ncbi.nlm.nih.gov/articles/PMC7984043/) identified four further clades in Ethiopia. These five genomes can anchor comparisons of the original two groups but cannot represent all known Xvm diversity. NCPPB 2005 was the only enset isolate in the 2012 panel. Its differences from the Ethiopian banana isolate NCPPB 2251 cannot establish host adaptation. The [2011 study of banana-associated Group 1 xanthomonads](https://pmc.ncbi.nlm.nih.gov/articles/PMC3927605/) also illustrates why host of isolation alone cannot define Xvm membership.
 
+## Revisiting the six-clade study
+
+[Nakato, Studholme, Blomme, Grant, Coutinho, Were, Wicker and Mahuku (2021), *Plant Pathology*](https://doi.org/10.1111/ppa.13308) genotyped 97 isolates. The phylogeny in Figure 2 combined 15 newly sequenced Xvm isolates with 12 previously sequenced isolates. The gene-content analysis used 18 assemblies. These different sample sizes matter when comparing the published results with the five strains here.
+
+The study found Clade 2 in Ethiopia and the Democratic Republic of Congo. Country alone is therefore an unreliable guide to clade membership. The earlier [Nakato et al. (2018) identification study](https://doi.org/10.1016/j.heliyon.2018.e01080) addressed a separate question. Identifying an isolate as Xvm does not establish where it falls within Xvm diversity.
+
+### Priority comparison — NCPPB 4379 against itself
+
+Section 3.4 and the preceding genome alignment results provide a useful baseline. The authors compared the new drafts with the finished NCPPB 4379 reference [GCA_000277895.2](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_000277895.2/) and reported no evidence of large rearrangements. NCPPB 4379 is also in this project.
+
+Start with a three-way comparison of that reference and the Trycycler and Hybracter versions of 4379. A useful first figure would show chromosome alignment after allowing for circular rotation and reverse orientation, with additional replicons shown separately. Record the accession version, sequence checksums and unresolved discrepancies. This establishes how much disagreement occurs within a single named strain before interpreting differences between strains. It also distinguishes the 2021 reference (4379) from the 2012 draft reference (4381).
+
+### Two questions about gene content
+
+| Published observation | What the new assemblies could clarify | Limit on interpretation |
+|---|---|---|
+| Of 4,467 gene clusters, 3,764 were core and 703 variable across 18 assemblies. | For strains represented in both datasets, how often does a previously missing or fragmented gene coincide with a draft contig end and appear intact in the newer assembly? Summarise confirmed differences, annotation discrepancies and unresolved cases separately. | Verify the strain overlap first. A core defined across five strains cannot be compared directly with the published 18-genome core. |
+| The authors attributed 56 variable genes to [pXCM49](https://www.ncbi.nlm.nih.gov/nuccore/CP034656.1). All sampled Clade 2 genomes carried it, while the distribution across the full tree was uneven. | For 4379, 4381 and 4395, compare the published Clade 2 expectation with the historical reads, newer reads and retained replicons in each assembly. Report these as separate evidence columns. | A missing assembly record alone cannot establish plasmid loss. The authors raised culture history as a possible explanation for discordance. These five strains cannot test the reported Clade 3 pattern. |
+
+### Guide to the supporting information
+
+The [publisher's supporting information](https://bsppjournals.onlinelibrary.wiley.com/doi/10.1111/ppa.13308) lists five figures and three tables. The following guide follows the article's descriptions. Individual supplement entries remain unverified.
+
+- **Table S1** — assembly statistics and sequence accessions for reconciling sample identities.
+- **Table S2 and Figure S1** — context for the 1,170 coding SNPs reported across the six clades. These have a different sampling frame from the 86 differences reported in 2012.
+- **Figure S2** — the original comparison with NCPPB 4379.
+- **Table S3** — cluster membership and presence/absence across the 18 assemblies, the starting point for assessing apparent gene absences.
+
 ## Input reads
 
 | Isolate | Illumina | Nanopore |
